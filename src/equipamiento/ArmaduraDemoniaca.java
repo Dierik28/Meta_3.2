@@ -11,13 +11,13 @@ public class ArmaduraDemoniaca implements Armadura {
         return "Armadura de escamas de dragón";
     }
 
+
     public void proteger(Personaje portador, int daño) {
         int dañoFinal = daño - getDefensa();
 
         if (dañoFinal < 0) {
             dañoFinal = 0;
         }
-
         System.out.println(getNombre() + " protege a " + portador.getNombre() + ". Daño final: " + dañoFinal);
     }
 }

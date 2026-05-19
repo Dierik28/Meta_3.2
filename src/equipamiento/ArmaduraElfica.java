@@ -11,6 +11,7 @@ public class ArmaduraElfica implements Armadura {
         return "Túnica de hojas de árbol";
     }
 
+
     public void proteger(Personaje portador, int daño) {
         int dañoFinal = daño - getDefensa();
 

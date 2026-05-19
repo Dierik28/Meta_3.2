@@ -6,6 +6,7 @@ import personajes.Mago;
 import personajes.Personaje;
 
 public class ArmaDemoniaca implements Arma {
+
     public int getDaño() {
         return 50;
     }

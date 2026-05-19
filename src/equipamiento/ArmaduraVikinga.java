@@ -7,6 +7,7 @@ public class ArmaduraVikinga implements Armadura {
         return 30;
     }
 
+
     public String getNombre() {
         return "Armadura de cuero y metal";
     }

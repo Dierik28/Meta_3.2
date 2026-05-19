@@ -10,6 +10,7 @@ public class ArmaVikinga implements Arma {
         return 45;
     }
 
+
     public String getNombre() {
         return "Hacha de dos manos";
     }

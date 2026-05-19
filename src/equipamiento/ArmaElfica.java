@@ -22,6 +22,7 @@ public class ArmaElfica implements Arma {
         objetivo.recibirDaño(daño);
     }
 
+
     private int calcularDaño(Personaje portador) {
         if (portador instanceof Guerrero) {
             return ((Guerrero) portador).calcularDañoAtaque();
